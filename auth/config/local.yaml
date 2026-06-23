@@ -1,0 +1,14 @@
+env: "local"
+storage_path: "./storage/sso.db"
+
+token_ttl: 1h
+grpc:
+  port: 8081
+  timeout: 10h
+  
+mysql:
+  host: "localhost"
+  port: "3306"
+  user: "root"
+  password: ""
+  dbname: "micro"
