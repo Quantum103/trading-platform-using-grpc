@@ -1,0 +1,10 @@
+version: "3"
+
+tasks:
+  generate:
+    aliases:
+      - gen
+    desc: "generate code from proto files"
+    cmds:
+      - mkdir -p ../gen/go
+      - protoc -I . proto/sso/sso.proto --go_out=../gen/go --go-grpc_out=../gen/go
